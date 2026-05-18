@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4a1060"/>
+      <stop offset="100%" style="stop-color:#8e24aa"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="340" fill="url(#bg)"/>
+  <!-- Circles design -->
+  <circle cx="480" cy="80" r="120" fill="rgba(255,255,255,0.05)"/>
+  <circle cx="480" cy="80" r="80" fill="rgba(255,255,255,0.05)"/>
+  <circle cx="130" cy="290" r="90" fill="rgba(255,255,255,0.04)"/>
+  <!-- Photoshop-like layers icon -->
+  <rect x="210" y="130" width="180" height="110" rx="6" fill="rgba(255,255,255,0.1)" transform="rotate(-8,300,185)"/>
+  <rect x="210" y="130" width="180" height="110" rx="6" fill="rgba(255,255,255,0.15)" transform="rotate(-3,300,185)"/>
+  <rect x="210" y="130" width="180" height="110" rx="6" fill="rgba(255,255,255,0.22)"/>
+  <text x="300" y="195" font-family="Arial" font-size="32" font-weight="bold" fill="rgba(255,255,255,0.6)" text-anchor="middle">Ps</text>
+  <!-- Category badge -->
+  <rect x="30" y="25" width="100" height="28" rx="14" fill="rgba(244,193,80,0.9)"/>
+  <text x="80" y="44" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#1a2233" text-anchor="middle">DIZAJN</text>
+  <!-- Title -->
+  <text x="300" y="58" font-family="Arial,sans-serif" font-size="24" font-weight="bold" fill="#ffffff" text-anchor="middle">Dizajn Grafik</text>
+  <text x="300" y="84" font-family="Arial,sans-serif" font-size="15" fill="rgba(255,255,255,0.75)" text-anchor="middle">me Adobe Photoshop</text>
+  <!-- Bottom bar -->
+  <rect x="0" y="310" width="600" height="30" fill="rgba(0,0,0,0.3)"/>
+  <text x="30" y="330" font-family="Arial,sans-serif" font-size="13" fill="rgba(255,255,255,0.6)">Akademia</text>
+  <text x="570" y="330" font-family="Arial,sans-serif" font-size="13" fill="rgba(255,255,255,0.6)" text-anchor="end">$49.99</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a2233"/>
+      <stop offset="100%" style="stop-color:#2c3e6b"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="340" fill="url(#bg)"/>
+  <!-- Code lines -->
+  <rect x="80" y="110" width="160" height="12" rx="6" fill="rgba(236,82,82,0.6)"/>
+  <rect x="80" y="134" width="220" height="12" rx="6" fill="rgba(255,255,255,0.2)"/>
+  <rect x="100" y="158" width="140" height="12" rx="6" fill="rgba(99,91,255,0.6)"/>
+  <rect x="100" y="182" width="180" height="12" rx="6" fill="rgba(255,255,255,0.15)"/>
+  <rect x="80" y="206" width="200" height="12" rx="6" fill="rgba(52,208,140,0.5)"/>
+  <rect x="80" y="230" width="130" height="12" rx="6" fill="rgba(255,255,255,0.2)"/>
+  <!-- JS badge -->
+  <rect x="360" y="110" width="170" height="140" rx="10" fill="#f0db4f"/>
+  <text x="445" y="215" font-family="Arial,sans-serif" font-size="62" font-weight="bold" fill="#323330" text-anchor="middle">JS</text>
+  <!-- Category badge -->
+  <rect x="30" y="25" width="110" height="28" rx="14" fill="rgba(240,219,79,0.95)"/>
+  <text x="85" y="44" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#1a2233" text-anchor="middle">PROGRAMIM</text>
+  <!-- Title -->
+  <text x="300" y="58" font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="middle">JavaScript Modern</text>
+  <text x="300" y="82" font-family="Arial,sans-serif" font-size="14" fill="rgba(255,255,255,0.7)" text-anchor="middle">ES6+ dhe React Hyrje</text>
+  <!-- Bottom bar -->
+  <rect x="0" y="310" width="600" height="30" fill="rgba(0,0,0,0.3)"/>
+  <text x="30" y="330" font-family="Arial,sans-serif" font-size="13" fill="rgba(255,255,255,0.6)">Akademia</text>
+  <text x="570" y="330" font-family="Arial,sans-serif" font-size="13" fill="rgba(255,255,255,0.6)" text-anchor="end">$34</text>
+</svg>

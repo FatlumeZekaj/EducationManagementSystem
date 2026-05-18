@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1b2a"/>
+      <stop offset="100%" style="stop-color:#1565c0"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="340" fill="url(#bg)"/>
+  <!-- Neural network nodes -->
+  <circle cx="120" cy="120" r="14" fill="rgba(99,91,255,0.7)"/>
+  <circle cx="120" cy="170" r="14" fill="rgba(99,91,255,0.7)"/>
+  <circle cx="120" cy="220" r="14" fill="rgba(99,91,255,0.7)"/>
+  <circle cx="240" cy="100" r="14" fill="rgba(52,208,140,0.7)"/>
+  <circle cx="240" cy="150" r="14" fill="rgba(52,208,140,0.7)"/>
+  <circle cx="240" cy="200" r="14" fill="rgba(52,208,140,0.7)"/>
+  <circle cx="240" cy="250" r="14" fill="rgba(52,208,140,0.7)"/>
+  <circle cx="360" cy="130" r="14" fill="rgba(236,82,82,0.7)"/>
+  <circle cx="360" cy="190" r="14" fill="rgba(236,82,82,0.7)"/>
+  <circle cx="480" cy="170" r="18" fill="rgba(244,193,80,0.9)"/>
+  <!-- Connection lines -->
+  <line x1="134" y1="120" x2="226" y2="100" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+  <line x1="134" y1="120" x2="226" y2="150" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+  <line x1="134" y1="170" x2="226" y2="150" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+  <line x1="134" y1="170" x2="226" y2="200" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+  <line x1="134" y1="220" x2="226" y2="200" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+  <line x1="134" y1="220" x2="226" y2="250" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+  <line x1="254" y1="100" x2="346" y2="130" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+  <line x1="254" y1="200" x2="346" y2="190" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+  <line x1="254" y1="250" x2="346" y2="190" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+  <line x1="374" y1="130" x2="462" y2="170" stroke="rgba(255,255,255,0.15)" stroke-width="2"/>
+  <line x1="374" y1="190" x2="462" y2="170" stroke="rgba(255,255,255,0.15)" stroke-width="2"/>
+  <!-- Category badge -->
+  <rect x="30" y="25" width="115" height="28" rx="14" fill="rgba(244,193,80,0.9)"/>
+  <text x="87" y="44" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#1a2233" text-anchor="middle">MACHINE LEARNING</text>
+  <!-- Title -->
+  <text x="300" y="295" font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="middle">Machine Learning</text>
+  <text x="300" y="320" font-family="Arial,sans-serif" font-size="14" fill="rgba(255,255,255,0.7)" text-anchor="middle">Python &amp; Scikit-Learn</text>
+  <!-- Bottom bar -->
+  <rect x="0" y="310" width="600" height="30" fill="rgba(0,0,0,0.4)"/>
+  <text x="30" y="330" font-family="Arial,sans-serif" font-size="13" fill="rgba(255,255,255,0.6)">Akademia</text>
+  <text x="570" y="330" font-family="Arial,sans-serif" font-size="13" fill="rgba(255,255,255,0.6)" text-anchor="end">$79.99</text>
+</svg>

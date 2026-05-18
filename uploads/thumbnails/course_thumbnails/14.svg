@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a0a0a"/>
+      <stop offset="100%" style="stop-color:#c62828"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="340" fill="url(#bg)"/>
+  <!-- Shield icon -->
+  <polygon points="300,90 390,130 390,200 300,250 210,200 210,130" fill="none" stroke="rgba(255,255,255,0.25)" stroke-width="3"/>
+  <polygon points="300,105 378,140 378,195 300,238 222,195 222,140" fill="rgba(255,255,255,0.08)"/>
+  <!-- Lock in shield -->
+  <rect x="278" y="160" width="44" height="34" rx="4" fill="rgba(255,255,255,0.3)"/>
+  <path d="M288,160 v-10 a12,12 0 0 1 24,0 v10" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="4"/>
+  <circle cx="300" cy="177" r="5" fill="rgba(255,255,255,0.6)"/>
+  <!-- Binary in background -->
+  <text x="80" y="100" font-family="monospace" font-size="11" fill="rgba(255,255,255,0.06)">01001100 01001101 01010011</text>
+  <text x="80" y="120" font-family="monospace" font-size="11" fill="rgba(255,255,255,0.06)">10110101 01010101 11001010</text>
+  <text x="80" y="260" font-family="monospace" font-size="11" fill="rgba(255,255,255,0.06)">01001100 01001101 01010011</text>
+  <text x="80" y="280" font-family="monospace" font-size="11" fill="rgba(255,255,255,0.06)">10110101 01010101 11001010</text>
+  <!-- Category badge -->
+  <rect x="30" y="25" width="130" height="28" rx="14" fill="rgba(244,193,80,0.9)"/>
+  <text x="95" y="44" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#1a2233" text-anchor="middle">CYBERSECURITY</text>
+  <!-- Title -->
+  <text x="300" y="295" font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="middle">Siguria Kompjuterike</text>
+  <text x="300" y="320" font-family="Arial,sans-serif" font-size="14" fill="rgba(255,255,255,0.7)" text-anchor="middle">Bazat dhe Etika</text>
+  <!-- Bottom bar -->
+  <rect x="0" y="310" width="600" height="30" fill="rgba(0,0,0,0.4)"/>
+  <text x="30" y="330" font-family="Arial,sans-serif" font-size="13" fill="rgba(255,255,255,0.6)">Akademia</text>
+  <text x="570" y="330" font-family="Arial,sans-serif" font-size="13" fill="rgba(255,255,255,0.6)" text-anchor="end">$59.99</text>
+</svg>

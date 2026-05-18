@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a3a5c"/>
+      <stop offset="100%" style="stop-color:#007791"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="340" fill="url(#bg)"/>
+  <rect x="0" y="0" width="600" height="340" fill="rgba(0,0,0,0.15)"/>
+  <!-- Grid pattern -->
+  <line x1="0" y1="85" x2="600" y2="85" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <line x1="0" y1="170" x2="600" y2="170" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <line x1="0" y1="255" x2="600" y2="255" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <line x1="150" y1="0" x2="150" y2="340" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <line x1="300" y1="0" x2="300" y2="340" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <line x1="450" y1="0" x2="450" y2="340" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <!-- Icon: Math symbol -->
+  <text x="300" y="155" font-family="Arial" font-size="90" fill="rgba(255,255,255,0.25)" text-anchor="middle">∑∫∂</text>
+  <!-- Category badge -->
+  <rect x="30" y="25" width="130" height="28" rx="14" fill="rgba(244,193,80,0.9)"/>
+  <text x="95" y="44" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#1a2233" text-anchor="middle">MATEMATIKË</text>
+  <!-- Title -->
+  <text x="300" y="240" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#ffffff" text-anchor="middle">Matematikë Diskrete</text>
+  <text x="300" y="272" font-family="Arial,sans-serif" font-size="15" fill="rgba(255,255,255,0.75)" text-anchor="middle">Logjika • Grafet • Kombinatorika</text>
+  <!-- Bottom bar -->
+  <rect x="0" y="310" width="600" height="30" fill="rgba(0,0,0,0.3)"/>
+  <text x="30" y="330" font-family="Arial,sans-serif" font-size="13" fill="rgba(255,255,255,0.6)">Akademia</text>
+  <text x="570" y="330" font-family="Arial,sans-serif" font-size="13" fill="rgba(255,255,255,0.6)" text-anchor="end">Falas</text>
+</svg>

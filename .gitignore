@@ -1,0 +1,43 @@
+# ----- OS / Editor junk -----
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# ----- Editor / IDE -----
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ----- Claude Code / AI tooling -----
+.claude/
+CLAUDE.md
+
+# ----- Composer dependencies -----
+/vendor/
+composer.lock
+
+# ----- CodeIgniter runtime -----
+# Session files
+ci_sessions/*
+!ci_sessions/index.html
+
+# Logs (keep the folder, ignore the log files)
+application/logs/*
+!application/logs/index.html
+
+# Cache (keep the folder, ignore cached files)
+application/cache/*
+!application/cache/index.html
+
+# ----- Environment / secrets -----
+.env
+*.local.php
+
+# ----- User-uploaded content (uncomment if you don't want to commit uploads) -----
+# uploads/lesson_files/*
+# uploads/thumbnails/*
+# uploads/category_thumbnails/*
+# uploads/user_image/*

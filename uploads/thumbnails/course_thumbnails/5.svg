@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a4a2e"/>
+      <stop offset="100%" style="stop-color:#2e7d32"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="340" fill="url(#bg)"/>
+  <!-- Bar chart icon -->
+  <rect x="170" y="200" width="40" height="70" rx="4" fill="rgba(255,255,255,0.15)"/>
+  <rect x="230" y="160" width="40" height="110" rx="4" fill="rgba(255,255,255,0.2)"/>
+  <rect x="290" y="120" width="40" height="150" rx="4" fill="rgba(255,255,255,0.25)"/>
+  <rect x="350" y="140" width="40" height="130" rx="4" fill="rgba(255,255,255,0.2)"/>
+  <rect x="410" y="180" width="40" height="90" rx="4" fill="rgba(255,255,255,0.15)"/>
+  <!-- Category badge -->
+  <rect x="30" y="25" width="110" height="28" rx="14" fill="rgba(244,193,80,0.9)"/>
+  <text x="85" y="44" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#1a2233" text-anchor="middle">STATISTIKË</text>
+  <!-- Title -->
+  <text x="300" y="58" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#ffffff" text-anchor="middle">Statistikë me R</text>
+  <text x="300" y="88" font-family="Arial,sans-serif" font-size="15" fill="rgba(255,255,255,0.75)" text-anchor="middle">Analiza e të Dhënave</text>
+  <!-- Bottom bar -->
+  <rect x="0" y="310" width="600" height="30" fill="rgba(0,0,0,0.3)"/>
+  <text x="30" y="330" font-family="Arial,sans-serif" font-size="13" fill="rgba(255,255,255,0.6)">Akademia</text>
+  <text x="570" y="330" font-family="Arial,sans-serif" font-size="13" fill="rgba(255,255,255,0.6)" text-anchor="end">$24</text>
+</svg>
